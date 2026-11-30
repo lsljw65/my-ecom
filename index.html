@@ -100,7 +100,7 @@
       <div class="flex items-center space-x-1">
         <select id="sortSelect" onchange="filterPortfolios()" class="bg-transparent text-slate-600 dark:text-slate-400 font-semibold focus:outline-none cursor-pointer">
           <option value="latest">최신순 정렬 ∨</option>
-          <option value="oldest">오래된순 정렬 ∨</option>
+          <option value="oldest" selected>오래된순 정렬 ∨</option>
         </select>
       </div>
     </div>
@@ -242,6 +242,8 @@
     let savedIds = JSON.parse(localStorage.getItem('savedPortfolios') || '[]');
     let currentCategory = '전체';
     let currentTab = 'all';
+    // 기존: let currentSort = 'latest';
+    let currentSort = 'oldest';
 
     // 대표 사이드바 메뉴 정의 (영상 메뉴 포함)
     const sideCategories = ['전체', '뷰티', '가구', '전자기기', '패션의류', 'FOOD', '🎬 영상/비디오'];

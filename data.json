@@ -208,5 +208,18 @@
     "summary": "시크한 매트 블랙과 골드 포인트의 고급스러운 연출에 LG생활건강 3대 대표 브랜드의 고기능성 헤어 및 오랄 케어 풀구성을 담아낸 프리미엄 선물세트입니다.",
     "detail_image": "https://lsljw65.github.io/my-ecom/images/lg/1.png,https://lsljw65.github.io/my-ecom/images/lg/2.png,https://lsljw65.github.io/my-ecom/images/lg/3.png,https://lsljw65.github.io/my-ecom/images/lg/4.png,https://lsljw65.github.io/my-ecom/images/lg/5.png,https://lsljw65.github.io/my-ecom/images/lg/6.png",
     "intent": "고급스러운 전용 패키지와 고기능성 풀구성을 강조하여 선물용 구매 전환율을 높이기 위한 세로형 상세페이지 디자인"
+  },
+  {
+    "id": 18,
+    "category": "식품/선물세트",
+    "title": "동원 스페셜 건강을 담은 마음 2호 선물세트",
+    "client": "동원",
+    "tags": "동원선물세트, 건강을담은마음2호, 참치선물세트, 명절선물세트, 실속선물세트",
+    "tools": "AI, Photoshop, Canva",
+    "thumbnail": "https://lsljw65.github.io/my-ecom/images/dongwon/1.png",
+    "summary": "차분한 딥 네이비 배경과 따뜻한 우드 톤의 대비 속에 감각적인 일러스트 패키지와 나트륨·지방을 덜어낸 8종 올인원 실속 구성을 담아낸 선물세트입니다.",
+    "detail_image": "https://lsljw65.github.io/my-ecom/images/dongwon/1.png,https://lsljw65.github.io/my-ecom/images/dongwon/2.png,https://lsljw65.github.io/my-ecom/images/dongwon/3.png,https://lsljw65.github.io/my-ecom/images/dongwon/4.png,https://lsljw65.github.io/my-ecom/images/dongwon/5.png,https://lsljw65.github.io/my-ecom/images/dongwon/6.png",
+    "intent": "건강을 고려한 8종 올인원 실속 구성과 따뜻한 선물 가치를 강조하여 구매 전환율을 높이기 위한 세로형 상세페이지 디자인"
   }
+]
 ]

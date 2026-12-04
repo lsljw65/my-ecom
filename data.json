@@ -184,5 +184,17 @@
     "detail_image": "",
     "intent": "20년 이상의 IT·그래픽 강의 경험을 바탕으로 입문자가 꼭 알아야 할 원리와 작업 속도를 높여주는 실무 단축키만을 엄선해 정리한 레퍼런스 강의",
     "video_url": "https://youtu.be/KLMofFZPFcw"
-  }
+  },
+  {
+    "id": 16,
+    "category": "건강식품/홍삼",
+    "title": "정관장 홍삼원 골드 60포 대용량 세트",
+    "client": "정관장",
+    "tags": "정관장홍삼, 홍삼원골드, 6년근홍삼, 건강식품, 명절선물세트",
+    "tools": "AI, Photoshop, Canva",
+    "thumbnail": "https://lsljw65.github.io/my-ecom/images/hogsam/1.png",
+    "summary": "중후한 다크 브라운과 골드 톤의 연출에 엄선된 6년근 홍삼과 8가지 전통 원료의 진한 조화를 담아낸 프리미엄 활력 세트입니다.",
+    "detail_image": "https://lsljw65.github.io/my-ecom/images/hogsam/1.png,https://lsljw65.github.io/my-ecom/images/hogsam/2.png,https://lsljw65.github.io/my-ecom/images/hogsam/3.png,https://lsljw65.github.io/my-ecom/images/hogsam/4.png,https://lsljw65.github.io/my-ecom/images/hogsam/5.png,https://lsljw65.github.io/my-ecom/images/hogsam/6.png",
+    "intent": "브랜드 신뢰도와 고급스러운 선물 가치를 강조하여 구매 전환율을 높이기 위한 세로형 상세페이지 디자인"
+  },
 ]
